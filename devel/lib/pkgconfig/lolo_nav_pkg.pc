@@ -1,0 +1,8 @@
+prefix=/home/carolyn/catkin_ws/devel
+
+Name: lolo_nav_pkg
+Description: Description of lolo_nav_pkg
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
